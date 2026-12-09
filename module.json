@@ -1,6 +1,7 @@
 {
-  "id": "database",
+  "id": "nebula",
+  "version": "1.0.0",
   "harness": "https://github.com/Alartist40/mazzaroth-harness",
-  "entry": "src/DatabaseWorkspace.tsx",
+  "entry": "src/NebulaWorkspace.tsx",
   "updated": "2026-12-09"
 }
