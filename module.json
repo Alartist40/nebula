@@ -1,0 +1,6 @@
+{
+  "id": "database",
+  "harness": "https://github.com/Alartist40/mazzaroth-harness",
+  "entry": "src/DatabaseWorkspace.tsx",
+  "updated": "2026-12-09"
+}
